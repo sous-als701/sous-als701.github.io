@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红描大本营在线观看免费_红描大本营高清剧集_红描大本营剧情资讯</title>
+<meta name="description" content="红描大本营在线观看免费主题站，汇总红描大本营高清剧集、剧情解析、角色档案与更新资讯，提供便捷观看指引与剧迷讨论。">
+<meta name="keywords" content="红描大本营在线观看免费,红描大本营,红描大本营高清剧集,红描大本营剧情,红描大本营角色">
+<meta name="theme-color" content="#1c2a4a">
+<link rel="canonical" href="https://www.hongmiaodabenying.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#14465c;
+  --brand-soft:#e6f2f6;
+  --accent:#e0703a;
+  --accent-soft:#fdeee6;
+  --ink:#182233;
+  --ink-2:#3d4a5f;
+  --ink-3:#6a7789;
+  --line:#d7e0e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,70,92,.10);
+  --shadow-sm:0 4px 14px rgba(20,70,92,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.container{width:92%;max-width:var(--maxw);margin-inline:auto}
+.prose p{margin:0 0 1.05em;color:var(--ink-2)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.3px}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.28rem .7rem;border-radius:999px;font-weight:700;margin-bottom:.7rem
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;justify-content:center;
+  border:1px solid transparent;border-radius:999px;padding:.68rem 1.35rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:.28s ease;
+  background:var(--brand);color:#fff;font-family:inherit
+}
+.btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn:active{transform:translateY(0)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,250,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;position:relative}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  width:46px;height:44px;cursor:pointer;position:relative
+}
+.nav-toggle span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:.26s}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:28px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:.22s
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-deep);background:var(--brand-soft)}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:var(--shadow);padding:.5rem;margin-top:.5rem;
+    display:none;max-height:70vh;overflow:auto
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch}
+  .nav a{padding:.8rem .9rem;border-bottom:1px solid #eef3f6}
+  .nav a:last-child{border-bottom:0}
+}
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#eaf4f8;
+  background:
+    radial-gradient(1100px 520px at 78% -10%, rgba(224,112,58,.42), transparent 62%),
+    linear-gradient(150deg,#12303f 0%,#1f6f8b 58%,#2b8aa8 100%);
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:linear-gradient(180deg,rgba(0,0,0,.6),transparent 78%);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,3rem);color:#fff;letter-spacing:.5px;
+  max-width:20ch;text-shadow:0 4px 24px rgba(0,0,0,.18)
+}
+.hero p{color:#d5e8ef;max-width:58ch;font-size:clamp(.98rem,1.4vw,1.06rem)}
+.hero-grid{display:grid;gap:2.2rem;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero .btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:#fff;line-height:1.3}
+.stat span{font-size:.82rem;color:#c7e0e9}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 48px rgba(6,30,42,.36);
+  border:1px solid rgba(255,255,255,.25)
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+/* ===== sections ===== */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:70ch}
+.sec-head p{color:var(--ink-3);margin:.2rem 0 0}
+.bg-alt{background:linear-gradient(180deg,#eef5f8,#f7fbfc)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);transition:.3s ease;overflow:hidden
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd7e2}
+.grid-3{display:grid;gap:1.3rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{display:grid;gap:1.3rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
+/* episode cards */
+.ep-card{display:flex;flex-direction:column}
+.ep-thumb{position:relative;overflow:hidden}
+.ep-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.ep-card:hover .ep-thumb img{transform:scale(1.06)}
+.ep-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,48,63,.86);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em
+}
+.ep-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.ep-body h3{margin:0;font-size:1.05rem}
+.ep-body p{margin:0;color:var(--ink-3);font-size:.92rem;flex:1}
+.ep-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.84rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.7rem}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.16rem .55rem;border-radius:999px}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.6rem 0 1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.44rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.24s;font-family:inherit
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;margin-left:auto;min-width:min(260px,100%)}
+.search-wrap input{
+  width:100%;padding:.6rem 1rem .6rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink)
+}
+.search-wrap input::placeholder{color:#94a3b2}
+.search-wrap::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7}
+.search-hint{font-size:.84rem;color:var(--ink-3);margin:.4rem 0 0;min-height:1.3em}
+.empty{display:none;text-align:center;color:var(--ink-3);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+/* plot timeline */
+.timeline{position:relative;margin-top:2rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.14rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand)
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-deep)}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.95rem}
+/* cast */
+.cast-card{padding:1.15rem;display:flex;gap:1rem;align-items:flex-start}
+.cast-card img{width:84px;height:84px;border-radius:14px;object-fit:cover;flex:0 0 auto;border:2px solid var(--brand-soft)}
+.cast-card h3{margin:0 0 .2rem;font-size:1.02rem}
+.cast-role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.4rem;display:block}
+.cast-card p{margin:0;font-size:.9rem;color:var(--ink-3)}
+/* interactive like/fav */
+.actions-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.24s;font-family:inherit
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.icon-btn.is-on{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.is-on:hover{background:#c85f2c;color:#fff}
+.count{font-variant-numeric:tabular-nums}
+/* guide table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);color:var(--ink-2)}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:800;letter-spacing:.03em}
+tbody tr:hover{background:#f7fbfd}
+tbody tr:last-child td{border-bottom:0}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;transition:.25s}
+.faq-item:hover{border-color:#bcd7e2}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q .arrow{transition:.28s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+/* news list */
+.news-item{display:flex;gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-date{flex:0 0 auto;text-align:center;background:var(--brand-soft);border-radius:12px;padding:.5rem .7rem;min-width:74px;height:fit-content}
+.news-date strong{display:block;color:var(--brand-deep);font-size:1.05rem;line-height:1.2}
+.news-date span{font-size:.74rem;color:var(--ink-3)}
+.news-item h3{margin:0 0 .25rem;font-size:1rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-3)}
+/* footer */
+.site-footer{background:#12303f;color:#b9d3dc;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#b9d3dc}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#94b4bf}
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:70;font-family:inherit
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#182233;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;
+  pointer-events:none;transition:.32s ease;z-index:90
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s cubic-bezier(.22,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="红描大本营在线观看免费 首页">
+      <span class="logo-mark" aria-hidden="true">红</span>
+      <span>红描大本营在线观看免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#episodes">剧集速览</a></li>
+        <li><a href="#plot">剧情解析</a></li>
+        <li><a href="#cast">角色档案</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">剧迷服务站</span>
+        <h1>红描大本营在线观看免费，剧集脉络一站理清</h1>
+        <p>把分散的剧情线、人物关系与更新节奏收拢到同一处，红描大本营在线观看免费主题站围绕红描大本营高清剧集整理剧集速览、分集解析与角色档案，帮助你在开播前后都能快速找到想看的段落，也能在评论区与同好交换观剧心得。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#episodes">查看剧集速览</a>
+          <a class="btn ghost" href="#plot">阅读剧情解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>24 集</strong><span>全季剧集脉络</span></div>
+          <div class="stat"><strong>8 位</strong><span>核心角色档案</span></div>
+          <div class="stat"><strong>每周更新</strong><span>剧情与资讯节拍</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="红描大本营夜间拍摄现场，灯光照亮剧组的取景街区" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- EPISODES -->
+  <section id="episodes">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">剧集速览</span>
+        <h2>红描大本营高清剧集精选</h2>
+        <p>按篇章整理红描大本营的高光段落，支持按标签与关键词筛选，快速定位想看的那一集。</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="剧集筛选">
+        <button class="chip is-active" data-tag="all">全部</button>
+        <button class="chip" data-tag="开篇">开篇</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="群像">群像</button>
+        <button class="chip" data-tag="情感">情感</button>
+        <div class="search-wrap">
+          <label class="skip" for="epSearch">搜索剧集</label>
+          <input id="epSearch" type="search" placeholder="搜索剧集标题或剧情关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid-3" id="epGrid">
+        <article class="card ep-card" data-tag="开篇" data-text="红描大本营 第一集 营地 开端 雨夜 入场">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="红描大本营第一集开场画面，雨夜营地的灯光与人群" loading="lazy" width="800" height="450">
+            <span class="ep-badge">第 1 集</span>
+          </div>
+          <div class="ep-body">
+            <h3>雨夜入场：营地初现</h3>
+            <p>暴雨把四面八方的来客推向同一处营地，红描大本营的第一条线索在收伞的瞬间被埋下。</p>
+            <div class="ep-meta"><span class="tag">开篇</span><span>时长 44 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="悬疑" data-text="红描大本营 第四集 账本 消失 追问 悬念">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70"
+                 alt="红描大本营第四集中摊开的旧账本与桌面文件" loading="lazy" width="800" height="450">
+            <span class="ep-badge">第 4 集</span>
+          </div>
+          <div class="ep-body">
+            <h3>账本失踪：白昼里的空白</h3>
+            <p>一页被撕去的记录让所有人的证词同时失效，红描大本营的第一场公开对峙就此展开。</p>
+            <div class="ep-meta"><span class="tag">悬疑</span><span>时长 46 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="群像" data-text="红描大本营 第七集 群像 分工 食堂 夜谈">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70"
+                 alt="红描大本营第七集群像场面，众人在长桌旁讨论分工" loading="lazy" width="800" height="450">
+            <span class="ep-badge">第 7 集</span>
+          </div>
+          <div class="ep-body">
+            <h3>长桌夜谈：谁在替谁说话</h3>
+            <p>红描大本营的长桌第一次坐满，八个人各自藏起半句话，气氛在玩笑与沉默之间来回摆动。</p>
+            <div class="ep-meta"><span class="tag">群像</span><span>时长 48 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="情感" data-text="红描大本营 第十一集 旧信 重逢 情感">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="红描大本营第十一集夜色山道，两个背影并肩同行" loading="lazy" width="800" height="450">
+            <span class="ep-badge">第 11 集</span>
+          </div>
+          <div class="ep-body">
+            <h3>旧信重读：山道上的解释</h3>
+            <p>一封迟到多年的信把误会逐条翻开，红描大本营最柔软的一场戏发生在没有台词的三分钟。</p>
+            <div class="ep-meta"><span class="tag">情感</span><span>时长 45 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="悬疑" data-text="红描大本营 第十五集 反转 录音 时间线">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70"
+                 alt="红描大本营第十五集录音设备特写，桌面摆放磁带与台灯" loading="lazy" width="800" height="450">
+            <span class="ep-badge">第 15 集</span>
+          </div>
+          <div class="ep-body">
+            <h3>磁带倒带：时间线的破口</h3>
+            <p>倒带回放的声音里藏着一句不该出现的话，红描大本营的推理线在这里彻底翻转。</p>
+            <div class="ep-meta"><span class="tag">悬疑</span><span>时长 47 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="情感" data-text="红描大本营 第二十集 告别 天台 结尾">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70"
+                 alt="红描大本营第二十集天台告别场景，黄昏天空下的栏杆" loading="lazy" width="800" height="450">
+            <span class="ep-badge">第 20 集</span>
+          </div>
+          <div class="ep-body">
+            <h3>天台告别：风把台词吹散</h3>
+            <p>红描大本营的天台成为最后一次对照，谁留下、谁离开，答案写在两个人的沉默里。</p>
+            <div class="ep-meta"><span class="tag">情感</span><span>时长 49 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="epEmpty">没有匹配的剧集，试试换一个关键词，例如“悬疑”“账本”“天台”。</div>
+
+      <div class="actions-row reveal">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span class="count" id="likeCount">1286</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏剧单</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLOT -->
+  <section class="bg-alt" id="plot">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">剧情解析</span>
+        <h2>红描大本营剧情解析：三条主线如何交汇</h2>
+        <p>红描大本营不是单线推进的故事，它以一处营地为中心，让线索、情感与群像三条动线在不同集数反复交叉。</p>
+      </div>
+      <div class="prose" style="max-width:76ch">
+        <p>红描大本营的叙事最打动人的地方，是它把“营地”当作一个会记住事情的容器。前六集看起来像在铺陈日常：谁负责搬运、谁守夜、谁抱怨天气，但每一次分工其实都在悄悄安置人物的位置。到了中段，这些位置开始互相牵制，一句早期随口说过的话，会在后面成为最锋利的一次追问。</p>
+        <p>若把红描大本营在线观看免费的观看顺序与剧情结构对照起来看，会发现编剧在节奏上做了很克制的手艺：悬疑部分从不靠突然惊吓推进，而是靠信息差累积；情感部分也不急着给出答案，而是让人物在生活细节里露馅。观众第一次看关注“谁是关键人物”，第二次看则更留意“谁在回避回答”。</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <h3>第一幕：集结与试探（第 1–6 集）</h3>
+          <p>营地成员陆续登场，红描大本营用一场暴雨对外来者的身份做了第一次划分。此时所有人都在试探彼此的底线，台词表面轻松，信息却异常密集。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二幕：线索彼此咬合（第 7–15 集）</h3>
+          <p>账本、磁带与夜谈三条线索逐集咬合，红描大本营的推理对象从“某个人”变成“某套规则”，群像戏的重量也在这一段达到峰值。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三幕：选择与留白（第 16–24 集）</h3>
+          <p>答案揭晓时，红描大本营刻意留下了一处空白，不解释人物的某个决定。正是这处留白，让剧集在收束之外仍保有回味空间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAST -->
+  <section id="cast">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">角色档案</span>
+        <h2>红描大本营主要角色与关系网</h2>
+        <p>八位核心角色的立场决定了红描大本营的每一次转向，性格与功能各不相同，也构成了最耐看的一组对手戏。</p>
+      </div>
+      <div class="grid-2" style="margin-top:1.8rem">
+        <article class="card cast-card reveal">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70"
+               alt="红描大本营角色沈清禾的扮演者肖像，短发侧脸" loading="lazy" width="300" height="300">
+          <div>
+            <h3>沈清禾</h3>
+            <span class="cast-role">营地协调人 · 沈清禾</span>
+            <p>擅长把所有冲突改写成流程问题，红描大本营里最冷静也最难猜的一位。她的记录习惯贯穿全季，是许多线索的起点。</p>
+          </div>
+        </article>
+        <article class="card cast-card reveal">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70"
+               alt="红描大本营角色顾行舟的扮演者肖像，正面自然光" loading="lazy" width="300" height="300">
+          <div>
+            <h3>顾行舟</h3>
+            <span class="cast-role">值守成员 · 顾行舟</span>
+            <p>说话直、记性差，却总能在关键时刻记起别人忽略的细节。红描大本营的许多笑点与转折都落在他身上。</p>
+          </div>
+        </article>
+        <article class="card cast-card reveal">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70"
+               alt="红描大本营角色林知夏的扮演者肖像，暖色光影" loading="lazy" width="300" height="300">
+          <div>
+            <h3>林知夏</h3>
+            <span class="cast-role">外联络人 · 林知夏</span>
+            <p>负责红描大本营与外界的所有沟通，情感线的核心人物。她说的每句话都留了退路，这也是她最让人心疼的地方。</p>
+          </div>
+        </article>
+        <article class="card cast-card reveal">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70"
+               alt="红描大本营角色周晚的扮演者肖像，安静神情" loading="lazy" width="300" height="300">
+          <div>
+            <h3>周晚</h3>
+            <span class="cast-role">后勤成员 · 周晚</span>
+            <p>存在感低，却掌握着最多现场信息。红描大本营的悬疑线多次由她的一个无心举动推动。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="bg-alt" id="guide">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">观看指南</span>
+        <h2>如何顺畅安排红描大本营在线观看免费</h2>
+        <p>把观看节奏、设备与网络环境提前理顺，追剧体验会明显更好。以下建议按常见家庭场景整理。</p>
+      </div>
+      <div class="prose" style="max-width:76ch;margin-top:1.2rem">
+        <p>红描大本营的剧集长度集中在 44–49 分钟，这个时长很适合一次看一到两集，既不会疲劳，也便于把每集的钩子接上下一集。如果是用电视或投影在大屏上观看红描大本营高清剧集，建议在开播前先确认片源清晰度与音量，夜间观看时把环境光调到低亮度暖光，画面暗场细节会更清楚。</p>
+        <p>手机端更适合通勤与碎片时间，但要注意网络稳定性与字幕字号。红描大本营在线观看免费的相关页面内容较多，建议提前把感兴趣的集数页收藏，避免在一堆链接里来回跳转。对于情节密集的中段，准备一张纸简单记下人物与时间点，会比反复回看高效得多。</p>
+      </div>
+      <div class="table-wrap reveal" style="margin-top:1.6rem">
+        <table>
+          <caption class="skip">红描大本营观看设备与环境建议</caption>
+          <thead>
+            <tr><th scope="col">观看场景</th><th scope="col">推荐设备</th><th scope="col">画质建议</th><th scope="col">注意事项</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>家庭客厅</td><td>电视 / 投影</td><td>1080P 及以上</td><td>提前检查音响与暗场亮度</td></tr>
+            <tr><td>通勤路上</td><td>手机 / 平板</td><td>720P 自适应</td><td>开启自动字幕，注意耳机电量</td></tr>
+            <tr><td>深夜补剧</td><td>平板 / 笔记本</td><td>1080P</td><td>使用暖光护眼，控制单次时长</td></tr>
+            <tr><td>朋友共看</td><td>笔记本投屏</td><td>1080P</td><td>提前筛选适合一起讨论的集数</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">动态资讯</span>
+        <h2>红描大本营近期动态与话题</h2>
+        <p>围绕红描大本营的幕后花絮、观众反馈与衍生讨论，持续整理成短资讯，便于随时了解最新风向。</p>
+      </div>
+      <div class="card reveal" style="padding:.6rem 1.3rem;margin-top:1.6rem">
+        <div class="news-item">
+          <div class="news-date"><strong>26</strong><span>11 月</span></div>
+          <div>
+            <h3>营地实景搭建细节公开，红描大本营群像戏获好评</h3>
+            <p>官方放出主场景搭建过程，长桌、账房与夜哨点位按剧情动线设计，观众评论“每个角落都对得上台词”。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><strong>12</strong><span>11 月</span></div>
+          <div>
+            <h3>红描大本营第二幕讨论升温，磁带线索成全季焦点</h3>
+            <p>关于第十五集倒带回放的解读视频持续增加，观众围绕“时间线是否被改动”展开激烈讨论。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><strong>29</strong><span>10 月</span></div>
+          <div>
+            <h3>主创分享红描大本营结局留白创作思路</h3>
+            <p>编剧提到结局的空场戏并非刻意悬置，而是希望把判断权交回观众手中，这也让红描大本营的话题热度延续至今。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <div class="news-date"><strong>15</strong><span>10 月</span></div>
+          <div>
+            <h3>角色档案更新，林知夏情感线解析成热门</h3>
+            <p>随着第十一集旧信戏播出，林知夏的人物动机被重新解读，相关长文与图文帖数量明显上升。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-alt" id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于红描大本营在线观看免费的常见问题</h2>
+        <p>整理观众询问频率较高的几类问题，点击即可展开查看。</p>
+      </div>
+      <div style="margin-top:1.6rem;max-width:80ch" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红描大本营一共多少集，更新节奏是怎样的？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">全季共 24 集，单集时长在 44–49 分钟之间。常规更新节奏为每周固定时段，遇到节假日会提前公布调整安排。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没看过前面几集，能直接看红描大本营中段吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以，但建议先补看第 1 集与第 4 集。红描大本营中段的推理依赖早期埋下的信息差，补两集就能顺畅接上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红描大本营高清剧集在手机上观看要注意什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">建议开启自动画质，暗场较多的集数选择 1080P；同时打开字幕并调大字号，避免通勤时反复暂停。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧集讨论应该从哪里参与更合适？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以在本页剧集速览下方点赞、收藏剧单，再结合剧情解析与角色档案留言。讨论时避免剧透标题，给新观众留出空间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的筛选功能怎么用？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">点击“开篇、悬疑、群像、情感”标签可快速归类剧集，也可以在搜索框输入“账本”“天台”等关键词做即时过滤。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>红描大本营在线观看免费</h4>
+        <p style="margin:0;font-size:.9rem;max-width:42ch">围绕红描大本营整理剧集速览、剧情解析、角色档案与观看建议，为剧迷提供一处安静、清晰的讨论据点。</p>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#episodes">剧集速览</a></li>
+          <li><a href="#plot">剧情解析</a></li>
+          <li><a href="#cast">角色档案</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>红描大本营</li>
+          <li>红描大本营高清剧集</li>
+          <li>红描大本营剧情</li>
+          <li>红描大本营角色</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红描大本营在线观看免费 · 内容仅供剧迷交流参考</span>
+      <span>本页信息更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer=null;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#epGrid .ep-card'));
+  var empty=document.getElementById('epEmpty');
+  var input=document.getElementById('epSearch');
+  var hint=document.getElementById('searchHint');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var okTag=(currentTag==='all')||card.getAttribute('data-tag')===currentTag;
+      var text=(card.getAttribute('data-text')+' '+card.textContent).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)!==-1;
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    empty.style.display=shown?'none':'block';
+    if(kw){
+      hint.textContent='搜索“'+input.value.trim()+'”：找到 '+shown+' 个相关剧集。';
+    }else{
+      hint.textContent='当前显示 '+shown+' 集，可按标签继续筛选。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var base=1286;
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('is-on');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    likeCount.textContent=String(on?base+1:base);
+    likeBtn.firstChild.nodeValue=on?'👍 已点赞 ':'👍 点赞 ';
+    toast(on?'感谢点赞，剧单热度 +1':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('is-on');
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    favBtn.textContent=on?'★ 已收藏剧单':'☆ 收藏剧单';
+    toast(on?'已收藏本页剧单':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){toast('已复制本页链接，可分享给剧友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 入场动效 */
+  var reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.12});
+    reveals.forEach(function(el){io.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"红描大本营在线观看免费",
+  "alternateName":"红描大本营剧迷服务站",
+  "url":"https://www.hongmiaodabenying.example/",
+  "description":"红描大本营在线观看免费主题站，汇总红描大本营高清剧集、剧情解析、角色档案与更新资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.hongmiaodabenying.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TVSeries",
+  "name":"红描大本营",
+  "numberOfEpisodes":"24",
+  "inLanguage":"zh-CN",
+  "description":"以一处营地为中心展开的群像剧集，围绕线索、情感与人物关系三条主线推进。",
+  "actor":[
+    {"@type":"Person","name":"沈清禾"},
+    {"@type":"Person","name":"顾行舟"},
+    {"@type":"Person","name":"林知夏"},
+    {"@type":"Person","name":"周晚"}
+  ]
+}
+</script>
+</body>
+</html>
